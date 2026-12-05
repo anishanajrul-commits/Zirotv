@@ -1,5 +1,10 @@
 #EXTM3U
 
+
+
+#EXTINF:-1 tvg-id="DisneyChannel" tvg-name="Disney Channel" tvg-logo="https://cdn.phototourl.com/member/2026-12-05-21eb409b-2aec-4c29-871e-cf2cbe8ad96c.png" group-title="Kids",Disney Channel
+https://sm-monirul.top/@sm_iptv_bd/live.php?id=disney_channels&sm=.m3u8
+
 #EXTINF:-1 tvg-id="559" tvg-name="Rang" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Rang.png" group-title="Live TV",Rang TV
 http://live.balajibroadband.com:3500/live/623.m3u8
 #EXTINF:-1 tvg-id="Pogo" tvg-name="Pogo" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pogo_Hindi.png" group-title="Kids",Pogo
