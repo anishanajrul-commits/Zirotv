@@ -11,10 +11,16 @@ https://sm-monirul.top/@sm_iptv_bd/live.php?id=disney_channels&sm=.m3u8
 http://live.balajibroadband.com:3500/live/623.m3u8
 #EXTINF:-1 tvg-id="Pogo" tvg-name="Pogo" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Pogo_Hindi.png" group-title="Kids",Pogo
 https://stream.ottplus.live/live/pogo_sd_abr/index.m3u8
+#EXTINF:-1 tvg-id="SuperHungama" tvg-name="Super Hungama" tvg-logo="https://cdn.phototourl.com/member/2026-12-06-918271e9-adf1-4942-a5c3-d7ad183f02d0.jpg" group-title="Kids",Super Hungama
+http://live.balajibroadband.com:3500/live/1392.m3u8
+#EXTINF:-1 tvg-id="StarSports3" tvg-name="Star Sports 3" tvg-logo="https://cdn.phototourl.com/member/2026-12-06-111dc118-d091-4789-a46c-c361382eaf6b.jpg" group-title="Sports",Star Sports 3
+http://live.balajibroadband.com:3500/live/1389.m3u8
+
+
+
 
 #EXTINF:-1 tvg-logo="https://www.sonypicturesnetworks.com/images/logos/SONY%20AATH.png",Sony Aath
 https://cloudplay-sonyliv.pages.dev/aath.m3u8
-
 
 #EXTINF:-1 tvg-id="zee-cinema" tvg-name="Zee Cinema" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeCinema.png" group-title="Movies",Zee Cinema
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
