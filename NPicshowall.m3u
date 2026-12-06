@@ -1,6 +1,8 @@
 #EXTM3U
 
 
+#EXTINF:-1 tvg-id="HungamaKids" tvg-name="Hungama Kids" tvg-logo="https://cdn.phototourl.com/member/2026-12-06-9c9cad04-c7a7-4caa-bb70-501aeb5c5b74.jpg" group-title="Kids",Hungama Kids
+http://live.balajibroadband.com:3500/live/1391.m3u8
 
 #EXTINF:-1 tvg-id="DisneyChannel" tvg-name="Disney Channel" tvg-logo="https://cdn.phototourl.com/member/2026-12-05-21eb409b-2aec-4c29-871e-cf2cbe8ad96c.png" group-title="Kids",Disney Channel
 https://sm-monirul.top/@sm_iptv_bd/live.php?id=disney_channels&sm=.m3u8
